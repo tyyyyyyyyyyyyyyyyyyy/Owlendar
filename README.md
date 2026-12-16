@@ -62,4 +62,4 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\build.ps1 -Test
 
 遇到问题，想让日历更顺手，或者有一件想给小伙伴穿的衣服？欢迎写给 [yiiii.tan.1@gmail.com](mailto:yiiii.tan.1@gmail.com) 或 [xihaaa@163.com](mailto:xihaaa@163.com)。在日历上按 **F1** 也能找到我们。
 
-请附上版本、操作步骤和预期效果。截图请先打码，不要公开日程库、聊天、邮箱授权码或推送密钥。
+请附上版本、操作步骤和预期效果。截图请先打码，不要公开日程库、聊天、邮箱授权码或推送密钥。 
