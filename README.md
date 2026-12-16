@@ -1,7 +1,7 @@
 [README.md](https://github.com/user-attachments/files/36418165/README.md)
 # Owlendar · 猫头鹰计划表
 
-一款中文 Windows 桌面日历。把本周计划排开，记下今天读到哪一页，也让小咕、团子和墨豆来陪你开一场迷你组会。
+一款科研人的中文 Windows 桌面日历。把本周计划排开，记下今天读到哪一页，也让小咕、团子和墨豆来陪你开一场迷你组会。
 
 **[使用指南](Owlendar/docs/guide.md)　·　[更新记录](Owlendar/CHANGELOG.md)　·　[数据与隐私](Owlendar/PRIVACY.md)　·　[联系创作者](#联系创作者)**
 
