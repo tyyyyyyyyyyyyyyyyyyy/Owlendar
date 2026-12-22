@@ -1,71 +1,54 @@
-[README.md](https://github.com/user-attachments/files/36418165/README.md)
 # Owlendar · 猫头鹰计划表
 
-一款科研人的中文 Windows 桌面日历。把本周计划排开，记下今天读到哪一页，也让小咕、团子和墨豆来陪你开一场迷你组会。
+**一款给科研人做的中文 Windows 桌面日历。记得下次要做什么，也记得上次做到哪儿。**
 
-**[使用指南](Owlendar/docs/guide.md)　·　[更新记录](Owlendar/CHANGELOG.md)　·　[数据与隐私](Owlendar/PRIVACY.md)　·　[联系创作者](#联系创作者)**
+[下载 Windows 版](https://github.com/tyyyyyyyyyyyyyyyyyyy/Owlendar/releases)　·　[使用指南](Owlendar/docs/guide.md)　·　[数据与隐私](Owlendar/PRIVACY.md)　·　[提建议](https://github.com/tyyyyyyyyyyyyyyyyyyy/Owlendar/issues)
 
-![连续滚动日历与伙伴团子，展示示例日程](Owlendar/docs/calendar.png)
+> 这周明明忙得要命，怎么一到组会，就想不起来自己干了什么？
 
-## 在 Windows 上使用
+做 Owlendar 时，我们想让**打过勾的计划，到了下周还有用**。上周读到哪一页，这周就从下一页接着读。每天写几句进展，开会前就有了一份提纲。
 
-1. 打开本项目的 **Releases**，下载最新版本下的 **OwlendarFestival-4.9.1-Windows.zip**。名为 Source code 的文件供开发者使用。
-2. 右键选择「全部解压」，将程序放在固定位置，双击 **OwlendarFestival-4.9.1.exe**。需要 .NET Framework 4.8。此版本未做代码签名，请核对下载来源。
-3. 按 **Ctrl + N** 写下第一件事，点击日程左侧的色条勾选完成。需要收提醒时可最小化程序，关闭窗口会退出。
+![Owlendar 深色主题下的三周日历，展示彩色日程、完成状态、农历和节日](Owlendar/docs/calendar.png)
 
-从 4.9 升级时先导出备份、退出旧版。同一 Windows 账户会继续使用原来的日程库。用过开机启动的用户，请在「设置 → 快捷键与窗口」检查路径。
+## 哪天事情多，哪一周就长高一点
 
-## 4.9.1 新玩法
+- **跨月连续滚动。** 从月底滑到下月初，按 <kbd>Home</kbd> 回到今天。也可以固定看 1–6 周或整月。
+- **长计划一眼看全。** 标题自动换行，整周随内容增高。七列始终等宽，农历和节日也不会挤歪版面。
+- **按自己的习惯调。** 四套主题，字号、行距、卡片间距和窗口透明度都能细调。
 
-- 计划卡点「好的」收起，点中间延后 10 分钟，点下箭头自选时长。不会更改计划时间或重复发送推送。
-- 三只伙伴分别记录漫游进度，每站抽一个动作。右键伙伴查看「漫游」，或到「动作 → 专属 → 漫游发现」试演。
+## 一句话，排好四次复习
 
-## 可以先试试
+单击左上角的小伙伴，试试这样说。
 
-| 想做什么 | 从哪里开始 |
+> 第 1、3、7、14 天晚上 8 点复习统计学
+
+它会先问你第 1 天是哪天。选 6 月 1 日，就能预览 **6 月 1、3、7、14 日**的四次复习，确认后一起加入日历。
+
+如果你说的是「两周后」，它会排在 **6 月 15 日**。差的这一天，它分得清。
+
+## 从这次组会，到下次组会
+
+| 这周遇到的事 | Owlendar 能帮上的忙 |
 | --- | --- |
-| 找去年回家的日期 | 按 Ctrl + F 输入「回家」，选「截至今天」，还可加上年份 |
-| 接着上次往下读 | 在「本次进度」记下「读到第 55 页」。下次查书名，点「接着安排」 |
-| 准备周报 | 在日期加号里的「每日总结」记几句，周末从底栏打开「周报」 |
-| 安排轻重缓急 | 打开「四象限」，也可以单击伙伴，用文字草拟计划再确认 |
-| 换个看法 | 在日历视图切到连续滚动或三周。设置面板的字号与间距能单独调 |
-| 收到小惊喜 | 右键给伙伴换装，双击看动作，五连点让它出门。想安静时可以暂停活动 |
+| 连开两场会，待办快堆满了 | 复制**四象限**里的提示词，交给常用的 AI 整理纪要。默认建议所有会议合计 10–20 条，数量可调。导入 JSON，只勾选这周要排的，其余留在草稿里。 |
+| 有的事定了时间，有的想隔几天做一件 | 给单条任务指定日期和时间，其他任务可以批量排。比如「1 周 3 天后开始，每隔 2 天排一条」。 |
+| 提醒响了，手头的事还没做完 | 点「10 分钟后提醒我」，也能自选时长。原日程时间不变。 |
+| 去年哪几天回过家？ | 按 <kbd>Ctrl</kbd> + <kbd>F</kbd> 搜「回家」加年份。日程、进度、每日总结一起查，不用提前给任务打标签。 |
+| 上次那本书读到哪儿了？ | 在「本次进度」记下「读到第 55 页」。下次搜书名，点**接着安排**，新草稿就从第 56 页开始。 |
+| 明天又要开组会了 | 开启组会查漏，提前一天找出近 7 天里完成了任务却没写总结的日子。补好**每日总结**，就能从**周报**复制提纲或导出 Markdown。 |
 
-### 今天谁主持组会？
+## 至于左上角那三位……
 
-![小咕、团子和墨豆的迷你组会动画](Owlendar/docs/meeting.gif)
+小咕、团子、墨豆，挑一只顺眼的，**快速点它五下**。
 
-在「伙伴串门」选择「三位一起 → 迷你组会」。装扮、节日换装和天气互动都可单独调整。想看更多手势，打开伙伴装扮里的「操作指南」。
+剩下的先不剧透。光是琢磨它们停下来以后该干点什么，我就差点忘了自己在写日历。多看两眼，你就知道我的 token 都花哪儿去了。
 
-<details>
-<summary>看看设置与反馈面板</summary>
+## 开始使用
 
-![带搜索的设置页](Owlendar/docs/settings.png)
-![伙伴明信片与反馈邮箱](Owlendar/docs/feedback.png)
+以上功能以 **4.9.3** 为准。运行需要 Windows 和 .NET Framework 4.8。下载后双击 EXE 即可运行，ZIP 包请先完整解压。
 
-</details>
+按 <kbd>Ctrl</kbd> + <kbd>N</kbd> 新建第一条日程，点左侧色条勾选完成。需要提醒时请保持程序运行，可以最小化。
 
-## 本地构建和检查
+无需注册。日历、聊天和中文排期都在本机处理，会议记录由你决定是否交给外部 AI。邮件提醒、微信推送和联网天气可按需开启。
 
-使用带有 .NET Framework 4.8 的 64 位 Windows，在可写的短路径解压源码。先进入 Owlendar 子文件夹，在包含 build.ps1 的文件夹中打开 PowerShell，检查脚本后运行第一行即可生成正式版。构建使用系统自带的 C# 编译器和 WPF，无需下载 NuGet 依赖。
-
-~~~powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\build.ps1 -Test
-.\Check.exe -breeze
-.\Check.exe -public
-.\Check.exe -echo
-.\Check.exe -meadow -still
-.\Check.exe -aura-page
-.\Check.exe
-~~~
-
-程序代码在 Owlendar/src，测试在 Owlendar/tests。测试使用示例数据，需可用的 Windows 图形桌面。上面的六个检查依次覆盖漫游与稍后提醒、发布页面与数据保护、查记录与动画、设置与天气、氛围装扮和基础回归。生成的文件在 checks。另有可选联网检查，运行 .\Check.exe -sky-probe 会向天气服务查询北京。
-
-日历和聊天在本机保存。邮件提醒、微信推送和联网天气可按需开启。天气来自 [Open-Meteo](https://open-meteo.com/)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)），地名来自 [GeoNames](https://www.geonames.org/)。应用把天气代码、风速和温度转成伙伴场景。使用服务前请查看 [Open-Meteo 条款](https://open-meteo.com/en/terms)。
-
-## 联系创作者
-
-遇到问题，想让日历更顺手，或者有一件想给小伙伴穿的衣服？欢迎写给 [yiiii.tan.1@gmail.com](mailto:yiiii.tan.1@gmail.com) 或 [xihaaa@163.com](mailto:xihaaa@163.com)。在日历上按 **F1** 也能找到我们。
-
-请附上版本、操作步骤和预期效果。截图请先打码，不要公开日程库、聊天、邮箱授权码或推送密钥。
+欢迎写信给 [yiiii.tan.1@gmail.com](mailto:yiiii.tan.1@gmail.com) 或 [xihaaa@163.com](mailto:xihaaa@163.com)。我们很想知道，**你每天用日历时，最想省掉哪一步？**
