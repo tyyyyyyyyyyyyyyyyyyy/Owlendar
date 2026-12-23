@@ -51,4 +51,4 @@
 
 无需注册。日历、聊天和中文排期都在本机处理，会议记录由你决定是否交给外部 AI。邮件提醒、微信推送和联网天气可按需开启。
 
-欢迎写信给 [yiiii.tan.1@gmail.com](mailto:yiiii.tan.1@gmail.com) 或 [xihaaa@163.com](mailto:xihaaa@163.com)。我们很想知道，**你每天用日历时，最想省掉哪一步？**
+欢迎写信给 [yiiii.tan.1@gmail.com](mailto:yiiii.tan.1@gmail.com) 或 [xihaaa@163.com](mailto:xihaaa@163.com)。求你了老大！！我们真的很想知道，**你每天用日历时，最想省掉哪一步！**
